@@ -1,6 +1,8 @@
 # MiiTux Universal Converter
 
-MiiTux Universal Converter turns a Tomodachi Life: Living the Dream resident into a rigged GLB avatar that can be imported into MiiTux VTuber. It also includes a Mii appearance editor, grouped outfit color variants, custom GLB props and a static black Frutiger Aero studio.
+Want to bring your Tomodachi Mii into MiiTux VTuber? This converter turns your Tomodachi Life: Living the Dream resident into a rigged GLB. Customize your Mii with appearance and outfit options, attach props, preview animations, and export in one static black Aero-themed studio. Model to GLB is built right in, so you can import other 3D models or ZIP files and convert them into custom props.
+
+[**Download MiiTux Universal Converter RC39 for Linux**](https://github.com/bryanmendoza04192000-source/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39) · [MiiTux VTuber 1.0 Beta 3](https://github.com/bryanmendoza04192000-source/MiiTux-VTuber/releases/tag/v1.0.0-beta.3)
 
 **Current build:** 0.15.0-rc39 for Linux x86-64 (experimental beta). The converter runs as one AppImage, with Python and the conversion/preview libraries bundled. This update has been verified on CachyOS; the earlier runtime was tested in isolated Ubuntu 24.04. A glibc 2.39 or newer Linux system is required for this build.
 
@@ -15,7 +17,7 @@ This is still beta software. Some formats, game-specific shaders and unverified 
 
 ## 1. Download and launch
 
-Download `MiiTux-Universal-Converter.AppImage` from the Releases section. Make it executable through your file manager (**Properties → Permissions**) and double-click it.
+Grab `MiiTux-Universal-Converter.AppImage` from the [current release page](https://github.com/bryanmendoza04192000-source/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39). Make it executable through your file manager (**Properties → Permissions**) and double-click it.
 
 If you prefer the terminal, open it in your download folder:
 
@@ -123,6 +125,8 @@ For advanced troubleshooting, run the AppImage with `--check` to verify the exis
 
 ## Credits and distribution
 
+The Universal Converter and its Tomodachi Life support are independently developed by Nemean. The separate MiiTux VTuber app’s classic Wii Mii support is based on the original Windows version of [MiiTuber by 3weeksbuilding](https://github.com/njiedev/miituber).
+
 Original game resources and personal saves must be supplied by each user. The AppImage includes its own application runtime and third-party notices, accessible under **Local assets & credits**. Keep the relevant source code, credits and license notices with public releases. Do not upload the resource setup ZIP, original BFRES/DAT files, extracted game directories, or anyone's personal save alongside the public AppImage.
 
 This is an independent fan project and is not affiliated with Nintendo. Mii and Tomodachi Life are trademarks of their respective owners.
@@ -184,4 +188,4 @@ The interface uses a static black Frutiger Aero theme with rounded glass buttons
 During the walkthrough, following the highlighted import, appearance, clothing or prop controls pauses the main tutorial. Completing the editor with Done acknowledges the completed task in the guide’s own voice and resumes at the next corresponding chapter; Cancel resumes the current chapter without claiming success. Stopping the test emote and successfully saving an edited project also advance their corresponding walkthrough chapters. Browsing Miis outside the walkthrough never opens a chat bubble.
 
 ### Built-in Model to GLB
-Click **Model to GLB** in the top bar. Nemean guides you through import, preview, export, and returning to your Mii, with animated dialogue and highlighted controls. The main tutorial includes this optional step; you can skip it if you already have a GLB. Browse or drop a model or ZIP archive, select its model, preview and export a self-contained GLB, then click Back to MiiTux. The exported GLB is available in Attach custom GLB; its folder is remembered. The original model and save remain unchanged. The bundled Assimp importer runs in a network-isolated sandbox. The standalone Model to GLB app remains available separately.
+Click **Model to GLB** in the top bar to convert common formats including OBJ, DAE, FBX, GLTF, GLB, STL and PLY, or a ZIP containing a supported model. Nemean guides you through import, preview, export, and returning to your Mii, with animated dialogue and highlighted controls. The main tutorial includes this optional step; you can skip it if you already have a GLB. Browse or drop a model or ZIP archive, select its model, preview and export a self-contained GLB, then click Back to MiiTux. The exported GLB is available in Attach custom GLB; its folder is remembered. The original model and save remain unchanged. The bundled Assimp importer runs in a network-isolated sandbox. The standalone Model to GLB app remains available separately.
