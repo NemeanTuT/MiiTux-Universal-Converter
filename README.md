@@ -19,6 +19,10 @@ Want to bring your Tomodachi Mii into MiiTux VTuber? This converter turns your T
 
 This is still beta software. Some formats, game-specific shaders and unverified customization combinations may behave differently from the original game.
 
+### Windows x64 (experimental)
+
+Open the current release page and download `MiiTux-Converter-Windows-x64-Bundled-Guides.zip`. Extract the entire archive and launch `MiiTux-Converter.exe`; keep its `_internal` folder with it. The packaged animation and application self-tests passed under Wine. Native Windows hardware and GUI testing of this hotfix remain pending. The build is unsigned.
+
 ## 1. Download and launch
 
 Grab `MiiTux-Universal-Converter.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1). Make it executable through your file manager (**Properties → Permissions**) and double-click it.
