@@ -2,13 +2,24 @@
 
 Want to bring your Tomodachi Mii into MiiTux VTuber? This converter turns your Tomodachi Life: Living the Dream resident into a rigged GLB. Customize your Mii with appearance and outfit options, attach props, preview animations, and export in one static black Aero-themed studio. Model to GLB is built right in, so you can import other 3D models or ZIP files and convert them into custom props.
 
-[**Download MiiTux Universal Converter RC39 for Linux**](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1) · [MiiTux VTuber 1.0 Beta 3](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1)
+## Choose your version
 
-**Current build:** 0.15.0-rc39 for Linux x86-64 (experimental beta). The converter runs as one AppImage, with Python and the conversion/preview libraries bundled. The guide hotfix (release revision guides.1) retains app version 0.15.0-rc39 and has been verified on CachyOS; the earlier runtime was tested in isolated Ubuntu 24.04. A glibc 2.39 or newer Linux system is required for this build.
+| Platform | Download app | Source |
+| --- | --- | --- |
+| **Linux x86-64** | [**Download for Linux (.AppImage)**](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Universal-Converter.AppImage) | [Linux source ZIP](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Universal-Converter-Source.zip) |
+| **Windows x64 (experimental)** | [**Download for Windows (.zip)**](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Converter-Windows-x64-Bundled-Guides.zip) | [Windows source ZIP](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Converter-Windows-x64-Bundled-Guides-Source.zip) |
+
+[Release notes and all downloads](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1) · Version `0.15.0-rc39` (guide hotfix).
+
+Both versions have Nemean and Esmae built in. No original DAT, BFRES or personal saves are included.
+
+[Get MiiTux VTuber](https://github.com/NemeanTuT/MiiTux-VTuber/releases/tag/v1.0.0-beta.3-guides.1).
+
+**Linux build:** 0.15.0-rc39 for Linux x86-64 (experimental beta). The converter runs as one AppImage, with Python and the conversion/preview libraries bundled. The guide hotfix (release revision guides.1) retains app version 0.15.0-rc39 and has been verified on CachyOS; the earlier runtime was tested in isolated Ubuntu 24.04. A glibc 2.39 or newer Linux system is required for this build.
 
 ## Guide hotfix (December 26, 2026)
 
-- Nemean and Esmae now appear as fully animated, bundled guide characters on a clean Linux installation. No separate local guide cache is required. Illustrated fallback remains available if a bundled guide cannot load. Original Nintendo game source archives and personal saves are not included.
+- Nemean and Esmae’s original animated guide assets are bundled in both Linux and Windows builds. No separate local guide cache is required. Illustrated fallback remains available if a bundled guide cannot load. Original Nintendo game source archives and personal saves are not included.
 
 ## Previous update (December 25, 2026)
 
@@ -23,7 +34,7 @@ This is still beta software. Some formats, game-specific shaders and unverified 
 
 Open the current release page and download `MiiTux-Converter-Windows-x64-Bundled-Guides.zip`. Extract the entire archive and launch `MiiTux-Converter.exe`; keep its `_internal` folder with it. The packaged animation and application self-tests passed under Wine. Native Windows hardware and GUI testing of this hotfix remain pending. The build is unsigned.
 
-## 1. Download and launch
+## 1. Download and launch on Linux
 
 Grab `MiiTux-Universal-Converter.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1). Make it executable through your file manager (**Properties → Permissions**) and double-click it.
 
