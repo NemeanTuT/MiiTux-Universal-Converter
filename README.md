@@ -6,13 +6,13 @@ Want to bring your own Tomodachi Mii into MiiTux? I made Universal Converter to 
 
 ## Download
 
-| Linux x86-64 | Windows x64 |
-| --- | --- |
-| [⬇ Download AppImage](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Universal-Converter-Linux-Hairfix.AppImage) | [⬇ Download Windows ZIP](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Converter-Windows-x64-Bundled-Guides.zip) |
+**Linux x86-64**
+
+[⬇ Download AppImage](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Universal-Converter-Linux-Hairfix.AppImage)
 
 [All downloads and source code](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1)
 
-On Linux, mark the AppImage executable and open it. If mounting fails, run it with `--appimage-extract-and-run`. On Windows, extract the ZIP before running the app.
+On Linux, mark the AppImage executable and open it. If mounting fails, run it with `--appimage-extract-and-run`.
 
 ## First-time setup
 
@@ -47,9 +47,9 @@ Supported formats include OBJ, DAE, FBX, GLTF, GLB, STL and PLY. Advanced materi
 
 If you want the original in-game idle animations and emotes, provide your own matching decompressed BFRES. It isn't needed just to export the GLB.
 
-## Windows and Linux
+## Linux compatibility
 
-Linux was tested on CachyOS (glibc 2.39 or newer). For Windows, run `MiiTux-Converter.exe` and keep the `_internal` folder beside it. The Windows build is an unsigned experimental beta and still needs native hardware testing.
+Linux was tested on CachyOS (glibc 2.39 or newer).
 
 I'm not going to pretend every system or every model will work perfectly. If you get an error, let me know so I can fix it.
 
@@ -59,7 +59,7 @@ I'm not going to pretend every system or every model will work perfectly. If you
 
 ## Building from source
 
-The matching Linux and Windows source ZIPs are in the [release](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1), with dependency and build instructions. You don't need the source code to run the app.
+The matching Linux source ZIPs are in the [release](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1), with dependency and build instructions. You don't need the source code to run the app.
 
 ## Credits
 

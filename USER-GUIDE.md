@@ -1,24 +1,20 @@
 # MiiTux Universal Converter — User Guide
 
-### Windows x64 (experimental)
-
-Open the current release page and download `MiiTux-Converter-Windows-x64-Bundled-Guides.zip`. Extract the entire archive and launch `MiiTux-Converter.exe`; keep its `_internal` folder with it. The packaged animation and application self-tests passed under Wine. Native Windows hardware and GUI testing of this hotfix remain pending. The build is unsigned.
-
 ## 1. Download and launch on Linux
 
-Grab `MiiTux-Universal-Converter.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1). Make it executable through your file manager (**Properties → Permissions**) and double-click it.
+Grab `MiiTux-Universal-Converter-Linux-Hairfix.AppImage` from the [current release page](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1). Make it executable through your file manager (**Properties → Permissions**) and double-click it.
 
 If you prefer the terminal, open it in your download folder:
 
 ```bash
-chmod +x MiiTux-Universal-Converter.AppImage
-./MiiTux-Universal-Converter.AppImage
+chmod +x MiiTux-Universal-Converter-Linux-Hairfix.AppImage
+./MiiTux-Universal-Converter-Linux-Hairfix.AppImage
 ```
 
 If AppImage mounting is unavailable:
 
 ```bash
-./MiiTux-Universal-Converter.AppImage --appimage-extract-and-run
+./MiiTux-Universal-Converter-Linux-Hairfix.AppImage --appimage-extract-and-run
 ```
 
 You do not need to install Python or Blender separately. MiiTux VTuber is a separate app and is not required for the conversion itself.
@@ -27,7 +23,7 @@ You do not need to install Python or Blender separately. MiiTux VTuber is a sepa
 
 | Item | When you need it |
 | --- | --- |
-| `MiiTux-Universal-Converter.AppImage` | To launch the converter. |
+| `MiiTux-Universal-Converter-Linux-Hairfix.AppImage` | To launch the converter. |
 | Matching extracted `romfs` and `exefs` game resources | One-time setup only. |
 | `Mii.sav` | Your resident data, whenever you want to convert a Mii. |
 
