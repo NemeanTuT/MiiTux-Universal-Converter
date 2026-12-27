@@ -8,7 +8,7 @@ Want to bring your own Tomodachi Mii into MiiTux? I made Universal Converter to 
 
 | Linux x86-64 | Windows x64 |
 | --- | --- |
-| [⬇ Download AppImage](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Universal-Converter.AppImage) | [⬇ Download Windows ZIP](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Converter-Windows-x64-Bundled-Guides.zip) |
+| [⬇ Download AppImage](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Universal-Converter-Linux-Hairfix.AppImage) | [⬇ Download Windows ZIP](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/download/v0.15.0-rc39-guides.1/MiiTux-Converter-Windows-x64-Bundled-Guides.zip) |
 
 [All downloads and source code](https://github.com/NemeanTuT/MiiTux-Universal-Converter/releases/tag/v0.15.0-rc39-guides.1)
 
